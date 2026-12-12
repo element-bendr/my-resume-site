@@ -14,7 +14,7 @@ certification
 - promotion branch: promotion/portfolio-world-production
 - Stage 07 exact preview candidate: `27989cb13b989382df69ef2a376f6314f7b9fb6c`
 - workflow state: workflow/active/portfolio-world-rebuild; Stages 00–07 certified
-- template source: icm-repo-template 2.4.0 @ 2596b37
+- template source: icm-repo-template 2.4.0 @ 96497ba (release icm-v2.4.0)
 
 ## Current state
 Stages 00–07 are formally certified. PR #15 promoted the certified application to `main` at `0c5131d5eb68dc566ea95422a2d80aef2126c373`. Production has not been deployed. The current ChatGPT environment cannot execute Wrangler against Cloudflare because no authenticated Cloudflare connector/deploy workflow is available and the isolated shell has no external network path. Runtime promotion to `main` is complete; production deployment and post-deploy smoke evidence remain outstanding.
